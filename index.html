@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CSS FACIL</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 color1">
+          <h2 class="text-center">HEADER</h2>
+        </div>
+        <div>
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+          <h3 class="text-center">::first-letter</h3>
+           <p class="first-letter">Ella se levanta a las seis de la mañana.</p>
+           Este pseudoelemento modifica la primera letra.
+          
+
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+           <h3 class="text-center">::first-line</h3>
+           <p class="first-line">Él se baña antes de salir de casa y sale con su hermana.
+            Van a ir al parque a jugar con sus amigos.
+           </p>
+           Este pseudoelemento modifica la primera línea.
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+          
+          <h3 class="text-center">::before</h3>
+           <p class="before">Ella toma el transporte público todas las mañanas para llegar a tiempo a su lugar de estudio y encontrarse con sus compañeros.
+           </p>
+           Contenido con texto insertado antes.
+
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+          <h3 class="text-center">::after</h3>
+           <p class="after">Él llega a casa después de trabajar, se cambia de ropa y descansa un rato mientras escucha música en su habitación.
+           </p>
+          Contenido con texto insertado después.
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+           <h3 class="text-center">::marker</h3>
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+
+          permite cambiar el estilo de las viñetas o los números que aparecen al lado de los elementos de una lista
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+          <h3 class="text-center">::selection</h3>
+            <p>Ella prepara el almuerzo para su familia, organiza los platos sobre la mesa y después lava los utensilios que utilizó para cocinar.</p>
+
+          Selecciona este texto para observar el cambio de color.
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+          <h3 class="text-center">::placeholder</h3>
+          <input type="text" placeholder="Escribe tu nombre">
+
+          <p class="text-center">permite cambiar la apariencia del texto de ejemplo que aparece dentro de un campo de formulario</p>
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+          <h3 class="text-center">::file-selector-button</h3>
+                <input type="file" >
+
+          <p class="text-center">permite modificar la apariencia del botón que aparece dentro de un (input tipo file o archivo)</p>
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+          <h3 class="text-center">::checkmark</h3>
+          <p>
+             permite cambiar la apariencia del texto de ejemplo que aparece dentro de un campo de formulario
+          </p>
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+           <h3 class="text-center">::search-text</h3>
+               <input type="search" placeholder="Buscar una palabra">
+               <p>Permite personalizar el texto de búsqueda en navegadores compatibles.</p>
+        
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+          <h3 class="text-center">::cue</h3>
+                <video controls width="300">
+                    <track kind="captions" srclang="es"
+                    label="Español" default>
+                </video>
+          <p>Personaliza los subtítulos de un video.</p>
+         
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+        <h3 class="text-center">::backdrop</h3>
+
+         <dialog id="ventana">
+          <h2>Ventana emergente</h2>
+          <p>Este es un ejemplo de ::backdrop</p>
+          <button onclick="document.getElementById('ventana').close()">
+        Cerrar
+          </button>
+         </dialog>
+
+         <button onclick="document.getElementById('ventana').showModal()">
+          Abrir ventana
+         </button>
+
+         <p>permite personalizar el fondo que aparece detrás de ciertos elementos que se muestran en pantalla completa o en ventanas modales</p>
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+          <h3 class="text-center">::details-content</h3>
+                <details>
+                    <summary>Ver más información</summary>
+                    <p>Este es el contenido desplegable.</p>
+                </details>
+
+        permite personalizar el contenido que se despliega dentro de un elemento (details) cuando el usuario lo abre.
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+          <h3 class="text-center">::column</h3>
+                 <p>Primera columna de contenido.</p>
+                 <p>Segunda columna de contenido.</p>
+                 <p>Tercera columna de contenido.</p>
+
+          permite seleccionar y personalizar una columna individual dentro de un contenedor que utiliza diseño de varias columnas
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+    <h3 class="text-center">::scroll-button()</h3>
+    <div class="carrusel">
+        <div class="elemento">Uno</div>
+        <div class="elemento">Dos</div>
+        <div class="elemento">Tres</div>
+        <div class="elemento">Cuatro</div>
+    </div>
+
+</div>
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+    <h3 class="text-center"> ::scroll-marker</h3>
+    <div class="carrusel marcadores">
+        <div class="elemento" id="uno">Primero</div>
+        <div class="elemento" id="dos">Segundo</div>
+        <div class="elemento" id="tres">Tercero</div>
+    </div>
+
+</div>
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+    <h3 class="text-center">::scroll-marker-group</h3>
+    <div class="carrusel grupo">
+        <div class="elemento">Primero</div>
+        <div class="elemento">Segundo</div>
+        <div class="elemento">Tercero</div>
+    </div>
+
+</div>
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+    <h3 class="text-center">::scroll-target-group</h3>
+    <nav class="navegacion">
+        <a href="#seccion1">Uno</a>
+        <a href="#seccion2">Dos</a>
+        <a href="#seccion3">Tres</a>
+    </nav>
+
+    <div id="seccion1" class="destino">Sección uno</div>
+    <div id="seccion2" class="destino">Sección dos</div>
+    <div id="seccion3" class="destino">Sección tres</div>
+
+</div>
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+    <h3 class="text-center">::part()</h3>
+    <mi-componente></mi-componente>
+
+</div>
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+    <h3 class="text-center">::slotted()</h3>
+    <mi-slot>
+        <span>Texto insertado en el componente</span>
+    </mi-slot>
+
+</div>
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+    <h3 class="text-center">::highlight()</h3>
+    <p class="resaltado">Este texto tiene una parte resaltada.</p>
+
+</div>
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+    <h3 class="text-center">::spelling-error</h3>
+    <p>Permite señalar errores de ortografía.</p>
+    <p>Ejemplo: texto con error ortográfico.</p>
+
+</div>
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+    <h3 class="text-center">::grammar-error</h3>
+    <p>Permite señalar errores gramaticales.</p>
+
+</div>
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+    <h3 class="text-center">::target-text</h3>
+    <p>Este es el texto de destino.</p>
+    <a href="#:~:text=Este%20es%20el%20texto%20de%20destino">
+        Resaltar texto
+    </a>
+
+</div>
+
+<div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+
+    <h3 class="text-center">::view-transition</h3>
+    <button onclick="cambiarVista()">Cambiar vista</button>
+    <p id="vista">Esta es la vista inicial.</p>
+
+</div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+          <h3 class="text-center">:first-of-type</h3>
+        <div class="ejemplo1">
+           <p>Este es el primer párrafo.</p>
+           <p>Este es el segundo párrafo.</p>
+           <p>Este es el tercer párrafo.</p>
+        </div>
+        </div>
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4 color2">
+          <h3 class="text-center">:last-of-type</h3>
+         <div class="ejemplo2">
+             <p>Este es el primer párrafo.</p>
+             <p>Este es el segundo párrafo.</p>
+             <p>Este es el último párrafo.</p>
+         </div>
+        </div>
+        
+        <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-12 col-xxl-12 color1">
+          FOOTER
+        </div>
+      </div>
+    </div>
+    <script > /* COMPONENTE PART */
+class MiComponente extends HTMLElement {
+    constructor() {
+        super();
+
+        const shadow = this.attachShadow({ mode: "open" });
+
+        shadow.innerHTML = `
+            <span part="texto">
+                Este texto utiliza ::part()
+            </span>
+        `;
+    }
+}
+
+customElements.define("mi-componente", MiComponente);
+
+
+/* COMPONENTE SLOTTED */
+class MiSlot extends HTMLElement {
+    constructor() {
+        super();
+
+        const shadow = this.attachShadow({ mode: "open" });
+
+        shadow.innerHTML = `
+            <slot></slot>
+        `;
+    }
+}
+
+customElements.define("mi-slot", MiSlot);
+
+
+/* HIGHLIGHT */
+const texto = document.querySelector(".resaltado");
+
+if (CSS.highlights && window.Highlight) {
+    const rango = new Range();
+
+    rango.setStart(texto.firstChild, 0);
+    rango.setEnd(texto.firstChild, 14);
+
+    CSS.highlights.set(
+        "mi-resaltado",
+        new Highlight(rango)
+    );
+}
+
+
+/* VIEW TRANSITION */
+function cambiarVista() {
+    const elemento = document.getElementById("vista");
+
+    const cambio = () => {
+        elemento.textContent =
+            elemento.textContent === "Esta es la vista inicial."
+            ? "Esta es la nueva vista."
+            : "Esta es la vista inicial.";
+    };
+
+    if (document.startViewTransition) {
+        document.startViewTransition(cambio);
+    } else {
+        cambio();
+    }
+}</script>
+  </body>
+</html>
